@@ -1,0 +1,16 @@
+.env
+.env.*
+*.pyc
+__pycache__/
+.venv/
+data/
+submissions_log/
+# keep only the final submission zip (added explicitly below)
+_experiment_artifacts*/
+_ab_ship_artifacts/
+_moe_artifacts/
+_ksweep_artifacts/
+.claude/
+submission/cf_item_embeddings.npy
+submissions_log/**/*.zip
+
